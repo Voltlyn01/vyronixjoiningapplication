@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Official Application Form for VYRONIX LABS. Submit your application securely."
+    />
+    <title>VYRONIX LABS — Official Application Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div aria-hidden="true" class="ambient-bg">
+      <div class="ambient-blob-top"></div>
+      <div class="ambient-blob-bottom"></div>
+    </div>
+
+    <main class="page-main">
+      <!-- Application Form View -->
+      <div id="formView" class="stack-lg">
+        <!-- Header -->
+        <header class="app-header">
+          <div aria-hidden="true" class="header-glow-1"></div>
+          <div aria-hidden="true" class="header-glow-2"></div>
+          <div aria-hidden="true" class="header-top-line"></div>
+
+          <div class="header-inner">
+            <div class="header-brand-row">
+              <div class="brand-lockup">
+                <div class="logo-frame">
+                  <img
+                    src="assets/vyronix-logo.jpg"
+                    alt="VYRONIX LABS Official Logo"
+                    class="logo-img"
+                    draggable="false"
+                  />
+                </div>
+                <div>
+                  <span class="brand-name">VYRONIX LABS</span>
+                  <span class="brand-subtitle">Official Recruitment Portal</span>
+                </div>
+              </div>
+
+              <div class="status-pill">
+                <span class="ping-dot-wrap">
+                  <span class="ping-dot-ring"></span>
+                  <span class="ping-dot-core"></span>
+                </span>
+                <span>Accepting Applications</span>
+              </div>
+            </div>
+
+            <div class="header-content">
+              <h1 class="header-heading">OFFICIAL APPLICATION FORM</h1>
+              <p class="header-supporting">
+                Thank you for your interest in becoming a part of VYRONIX LABS. Please complete the application form below and provide accurate information.
+              </p>
+              <div class="header-notice">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+                <span>All information submitted will be reviewed by the authorized representatives of VYRONIX LABS.</span>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Sticky Progress Bar -->
+        <div class="progress-bar-card">
+          <div class="progress-header">
+            <div class="progress-title">
+              <span class="progress-dot"></span>
+              <span>Application Completion</span>
+            </div>
+            <span id="progressCount" class="progress-count">0% (0/13 required)</span>
+          </div>
+          <div class="progress-track">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <!-- Application Form -->
+        <form id="applicationForm" novalidate class="stack-lg">
+          <!-- SECTION A — PERSONAL INFORMATION -->
+          <section class="section-card reveal-pending">
+            <div class="section-header">
+              <span class="section-badge">Section A</span>
+              <h2 class="section-title">Personal Information</h2>
+              <p class="section-desc">Provide your legal identity and current contact details.</p>
+            </div>
+
+            <div class="field-grid">
+              <div class="form-field col-span-full" data-field-id="fullLegalName">
+                <label for="fullLegalName" class="field-label">
+                  <span>Full Legal Name</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="fullLegalName"
+                  name="fullLegalName"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Enter your full legal name"
+                  class="form-input"
+                />
+                <p id="error-fullLegalName" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="emailAddress">
+                <label for="emailAddress" class="field-label">
+                  <span>Email Address</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="emailAddress"
+                  name="emailAddress"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="name@example.com"
+                  class="form-input"
+                />
+                <p id="hint-emailAddress" class="field-hint hidden">Valid email address</p>
+                <p id="error-emailAddress" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="mobileNumber">
+                <label for="mobileNumber" class="field-label">
+                  <span>Mobile Number</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="mobileNumber"
+                  name="mobileNumber"
+                  type="tel"
+                  inputmode="numeric"
+                  maxlength="10"
+                  pattern="\d{10}"
+                  autocomplete="tel-national"
+                  placeholder="9876543210"
+                  class="form-input"
+                />
+                <p id="hint-mobileNumber" class="field-hint">Enter 10-digit mobile number</p>
+                <p id="error-mobileNumber" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="dateOfBirth">
+                <label for="dateOfBirth" class="field-label">
+                  <span>Date of Birth</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="dateOfBirth"
+                  name="dateOfBirth"
+                  type="date"
+                  class="form-input"
+                />
+                <p id="error-dateOfBirth" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="gender">
+                <label for="gender" class="field-label">
+                  <span>Gender</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <select id="gender" name="gender" class="form-select">
+                  <option value="">Select gender</option>
+                </select>
+                <p id="error-gender" class="field-error hidden" role="alert"></p>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION B — APPLICATION DETAILS -->
+          <section class="section-card reveal-pending">
+            <div class="section-header">
+              <span class="section-badge">Section B</span>
+              <h2 class="section-title">Application Details</h2>
+              <p class="section-desc">Specify the role, department, and your current academic or professional background.</p>
+            </div>
+
+            <div class="field-grid">
+              <div class="form-field" data-field-id="positionApplyingFor">
+                <label for="positionApplyingFor" class="field-label">
+                  <span>Position Applying For</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <select id="positionApplyingFor" name="positionApplyingFor" class="form-select">
+                  <option value="">Select position</option>
+                </select>
+                <p id="error-positionApplyingFor" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="department">
+                <label for="department" class="field-label">
+                  <span>Department</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <select id="department" name="department" class="form-select">
+                  <option value="">Select department</option>
+                </select>
+                <p id="error-department" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="currentEducationalQualification">
+                <label for="currentEducationalQualification" class="field-label">
+                  <span>Current Educational Qualification</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="currentEducationalQualification"
+                  name="currentEducationalQualification"
+                  type="text"
+                  placeholder="e.g., B.Tech in Computer Science, MBA"
+                  class="form-input"
+                />
+                <p id="error-currentEducationalQualification" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="institutionUniversityName">
+                <label for="institutionUniversityName" class="field-label">
+                  <span>Institution / University Name</span>
+                  <span class="opt-tag">(optional)</span>
+                </label>
+                <input
+                  id="institutionUniversityName"
+                  name="institutionUniversityName"
+                  type="text"
+                  placeholder="Enter institution or university name"
+                  class="form-input"
+                />
+                <p id="error-institutionUniversityName" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="currentAcademicProfessionalStatus">
+                <label for="currentAcademicProfessionalStatus" class="field-label">
+                  <span>Current Academic / Professional Status</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <select id="currentAcademicProfessionalStatus" name="currentAcademicProfessionalStatus" class="form-select">
+                  <option value="">Select current status</option>
+                </select>
+                <p id="error-currentAcademicProfessionalStatus" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="experienceLevel">
+                <span class="field-label">
+                  <span>Experience Level</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </span>
+                <div id="experienceLevelGroup" role="radiogroup" class="radio-pill-group"></div>
+                <p id="error-experienceLevel" class="field-error hidden" role="alert"></p>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION C — SKILLS -->
+          <section class="section-card reveal-pending">
+            <div class="section-header">
+              <span class="section-badge">Section C</span>
+              <h2 class="section-title">Skills</h2>
+              <p class="section-desc">Tick all skills that you possess and are confident working with.</p>
+            </div>
+
+            <div class="form-field" data-field-id="skills">
+              <span class="field-label">
+                <span>Select Your Skills</span>
+                <span class="req-star" aria-hidden="true">*</span>
+              </span>
+              <div id="skillsGrid" class="skills-grid"></div>
+              <p id="skillsHint" class="field-hint">Select at least one skill</p>
+              <p id="error-skills" class="field-error hidden" role="alert"></p>
+            </div>
+          </section>
+
+          <!-- SECTION D — PORTFOLIO & LINKS -->
+          <section class="section-card reveal-pending">
+            <div class="section-header">
+              <span class="section-badge">Section D</span>
+              <h2 class="section-title">Portfolio &amp; Links</h2>
+              <p class="section-desc">Provide your GitHub profile and any relevant professional links.</p>
+            </div>
+
+            <div class="field-grid">
+              <div class="form-field" data-field-id="linkedinProfile">
+                <label for="linkedinProfile" class="field-label">
+                  <span>LinkedIn Profile</span>
+                  <span class="opt-tag">(optional)</span>
+                </label>
+                <input
+                  id="linkedinProfile"
+                  name="linkedinProfile"
+                  type="url"
+                  placeholder="https://linkedin.com/in/username"
+                  class="form-input"
+                />
+                <p id="error-linkedinProfile" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="githubProfile">
+                <label for="githubProfile" class="field-label">
+                  <span>GitHub Profile</span>
+                  <span class="req-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="githubProfile"
+                  name="githubProfile"
+                  type="url"
+                  placeholder="https://github.com/username"
+                  class="form-input"
+                />
+                <p id="error-githubProfile" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="portfolioWebsite">
+                <label for="portfolioWebsite" class="field-label">
+                  <span>Portfolio Website</span>
+                  <span class="opt-tag">(optional)</span>
+                </label>
+                <input
+                  id="portfolioWebsite"
+                  name="portfolioWebsite"
+                  type="url"
+                  placeholder="https://yourportfolio.com"
+                  class="form-input"
+                />
+                <p id="error-portfolioWebsite" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div class="form-field" data-field-id="otherRelevantLinks">
+                <label for="otherRelevantLinks" class="field-label">
+                  <span>Other Relevant Links</span>
+                  <span class="opt-tag">(optional)</span>
+                </label>
+                <input
+                  id="otherRelevantLinks"
+                  name="otherRelevantLinks"
+                  type="url"
+                  placeholder="https://..."
+                  class="form-input"
+                />
+                <p id="error-otherRelevantLinks" class="field-error hidden" role="alert"></p>
+              </div>
+            </div>
+          </section>
+
+          <!-- TERMS & CONDITIONS -->
+          <section id="terms-and-conditions" class="section-card reveal-pending">
+            <div class="terms-header-row">
+              <div class="terms-title-group">
+                <div class="terms-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/>
+                    <path d="M14 2v4a2 2 0 0 0 2 2h4"/>
+                    <path d="m9 15 2 2 4-4"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="terms-meta">Effective Date: December 8, 2026 &bull; Version 2026.1</span>
+                  <h2 class="section-title" style="margin-top: 2px;">Terms &amp; Conditions of Application</h2>
+                </div>
+              </div>
+
+              <div class="terms-actions">
+                <button type="button" id="toggleTermsBtn" aria-expanded="false" class="btn-secondary-sm">
+                  <span id="toggleTermsLabel">Read Inline</span>
+                  <svg id="toggleTermsChevron" class="chevron-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"/>
+                  </svg>
+                </button>
+                <button type="button" id="openTermsModalBtn" class="btn-primary-sm">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"/>
+                    <polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" x2="14" y1="3" y2="10"/>
+                    <line x1="3" x2="10" y1="21" y2="14"/>
+                  </svg>
+                  <span>Open Full View</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="terms-intro-row">
+              <p class="terms-intro-text">
+                By submitting an application to VYRONIX LABS, you acknowledge that you have read, understood and agreed to the following Terms &amp; Conditions.
+              </p>
+              <span id="mandatoryReadingBadge" class="mandatory-reading-pill hidden">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+                <span>Mandatory Reading</span>
+              </span>
+            </div>
+
+            <div id="termsAccordionPanel" class="terms-accordion-panel" style="max-height: 0; opacity: 0;">
+              <div id="termsInlineList" class="terms-accordion-inner"></div>
+            </div>
+          </section>
+
+          <!-- MANDATORY DECLARATIONS -->
+          <section id="declarationsSection" class="section-card reveal-pending" data-field-id="declarations">
+            <div class="section-header">
+              <span class="section-badge">Mandatory Declarations</span>
+              <h2 class="section-title">Applicant Confirmation &amp; Consent</h2>
+              <p class="section-desc">All three declarations below are required before submitting your application.</p>
+            </div>
+
+            <div class="declarations-list">
+              <label class="declaration-item" data-decl-label="agreedToTerms">
+                <input type="checkbox" id="agreedToTerms" class="sr-only" />
+                <span class="custom-checkbox-box" id="box-agreedToTerms"></span>
+                <span class="declaration-text">
+                  I have read and agree to the VYRONIX LABS Terms &amp; Conditions.
+                  <button type="button" class="inline-link-btn open-terms-trigger">(View Terms &amp; Conditions)</button>
+                </span>
+              </label>
+
+              <label class="declaration-item" data-decl-label="confirmedAccuracy">
+                <input type="checkbox" id="confirmedAccuracy" class="sr-only" />
+                <span class="custom-checkbox-box" id="box-confirmedAccuracy"></span>
+                <span class="declaration-text">
+                  I confirm that all information and documents provided are accurate and genuine.
+                </span>
+              </label>
+
+              <label class="declaration-item" data-decl-label="consentedToProcessing">
+                <input type="checkbox" id="consentedToProcessing" class="sr-only" />
+                <span class="custom-checkbox-box" id="box-consentedToProcessing"></span>
+                <span class="declaration-text">
+                  I consent to the collection and processing of my personal information for recruitment purposes.
+                  <button type="button" class="inline-link-btn open-terms-trigger">(See Clause 7: Data Privacy)</button>
+                </span>
+              </label>
+            </div>
+
+            <p id="error-declarations" class="field-error hidden" style="margin-top: 1rem;" role="alert"></p>
+          </section>
+
+          <!-- Submit Error Banner -->
+          <div id="submitErrorBanner" class="submit-error-banner hidden" role="alert">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/>
+              <path d="M12 9v4"/>
+              <path d="M12 17h.01"/>
+            </svg>
+            <div>
+              <p style="font-weight: 600;">Submission Failed</p>
+              <p id="submitErrorMessage" style="margin-top: 2px; font-size: 0.8125rem;"></p>
+              <p style="margin-top: 4px; font-size: 0.75rem; opacity: 0.9;">
+                Your entered information has been preserved. You may retry submission safely.
+              </p>
+            </div>
+          </div>
+
+          <!-- Submit Bar -->
+          <div class="submit-bar">
+            <p style="font-size: 0.75rem; color: var(--slate);">
+              Fields marked with <span class="req-star" style="font-weight: 600;">*</span> are mandatory.
+            </p>
+            <button type="submit" id="submitBtn" class="submit-btn">
+              <svg id="submitIconSend" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/>
+                <path d="m21.854 2.147-10.94 10.939"/>
+              </svg>
+              <svg id="submitIconSpinner" class="spinner hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12a9 9 0 1 1-6.219-8.56"/>
+              </svg>
+              <span id="submitBtnText">SUBMIT APPLICATION</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Success Screen View -->
+      <div id="successView" class="success-card hidden">
+        <div class="success-hero">
+          <div style="display: flex; justify-content: center;">
+            <div class="logo-frame">
+              <img
+                src="assets/vyronix-logo.jpg"
+                alt="VYRONIX LABS Official Logo"
+                class="logo-img logo-img-sm"
+                draggable="false"
+              />
+            </div>
+          </div>
+          <p style="margin-top: 0.75rem; font-size: 0.6875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.24em; color: rgba(231, 235, 240, 0.8);">
+            VYRONIX LABS
+          </p>
+
+          <div class="success-check-circle">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+
+          <h1 class="success-heading">APPLICATION SUBMITTED SUCCESSFULLY</h1>
+        </div>
+
+        <div class="success-body">
+          <p class="success-message">
+            Thank you for your interest in VYRONIX LABS. Your application has been
+            successfully received. We appreciate your time and interest in our
+            organization.
+          </p>
+
+          <div class="success-summary-box">
+            <div class="summary-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#263B5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 2px; flex-shrink: 0;" aria-hidden="true">
+                <line x1="4" x2="20" y1="9" y2="9"/>
+                <line x1="4" x2="20" y1="15" y2="15"/>
+                <line x1="10" x2="8" y1="3" y2="21"/>
+                <line x1="16" x2="14" y1="3" y2="21"/>
+              </svg>
+              <div>
+                <p class="summary-kicker">Application ID</p>
+                <p id="successAppId" class="summary-mono"></p>
+              </div>
+            </div>
+
+            <div class="summary-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#263B5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 2px; flex-shrink: 0;" aria-hidden="true">
+                <path d="M8 2v4"/>
+                <path d="M16 2v4"/>
+                <rect width="18" height="18" x="3" y="4" rx="2"/>
+                <path d="M3 10h18"/>
+                <path d="m9 16 2 2 4-4"/>
+              </svg>
+              <div>
+                <p class="summary-kicker">Submission Confirmation</p>
+                <p id="successConfirmedAt" class="summary-value"></p>
+              </div>
+            </div>
+
+            <div class="summary-row col-span-full summary-row-divider">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#263B5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 2px; flex-shrink: 0;" aria-hidden="true">
+                <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+              <p style="font-size: 0.75rem; color: var(--slate);">
+                Applicant: <strong id="successApplicantName" style="color: var(--navy-primary);"></strong>
+                &bull; Position:
+                <strong id="successPosition" style="color: var(--navy-primary);"></strong>
+              </p>
+            </div>
+
+            <div class="summary-row col-span-full summary-row-divider">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 2px; flex-shrink: 0;" aria-hidden="true">
+                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/>
+                <path d="M14 2v4a2 2 0 0 0 2 2h4"/>
+                <path d="m9 15 2 2 4-4"/>
+              </svg>
+              <div>
+                <p class="summary-kicker">Terms &amp; Conditions</p>
+                <p class="summary-value" style="font-size: 0.75rem;">Accepted</p>
+                <p id="successConsentNote" style="margin-top: 0.25rem; font-size: 0.6875rem; line-height: 1.55; color: var(--slate);"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="done-btn-wrap">
+            <button type="button" id="doneBtn" class="done-btn">DONE</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Terms & Conditions Full Modal -->
+    <div id="termsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <p class="modal-kicker">VYRONIX LABS &bull; Effective December 8, 2026</p>
+            <h3 id="terms-modal-title" class="modal-title">Terms &amp; Conditions of Application</h3>
+          </div>
+          <button type="button" id="closeTermsModalX" aria-label="Close Terms & Conditions" class="modal-close-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"/>
+              <path d="m6 6 12 12"/>
+            </svg>
+          </button>
+        </div>
+
+        <div id="termsModalList" class="modal-body"></div>
+
+        <div class="modal-footer">
+          <span style="font-size: 0.75rem; color: var(--slate);">13 clauses &bull; Version 2026.1</span>
+          <button type="button" id="closeTermsModalBtn" class="btn-primary-sm" style="padding: 0.5rem 1.25rem;">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="company-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-company">VYRONIX LABS</p>
+          <p class="footer-sub">Official Recruitment Application Portal</p>
+        </div>
+
+        <div class="footer-leaders">
+          <div class="leader-item">
+            <p class="leader-role">FOUNDER</p>
+            <p class="leader-name">SUVAJIT SAHA</p>
+          </div>
+          <div class="leader-item">
+            <p class="leader-role">CO-FOUNDER</p>
+            <p class="leader-name">SWASTIK PAUL</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
